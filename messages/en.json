@@ -1,0 +1,29 @@
+{
+    "home": {
+        "title": "Welcome to my i18n project",
+        "button": "Explore"
+    },
+    "login": {
+        "title": "Login",
+        "email": "Email",
+        "password": "Password",
+        "button": "Sign in",
+        "error": "Invalid email or password"
+    },
+    "register": {
+        "title": "Create account",
+        "email": "Email",
+        "password": "Password",
+        "button": "Sign up"
+    },
+    "layout": {
+        "title": "I18n Project",
+        "footer": "Project footer",
+        "nav": {
+            "home": "Home",
+            "login": "Login",
+            "register": "Register",
+            "logout": "Logout"
+        }
+    }
+}

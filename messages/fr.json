@@ -1,0 +1,29 @@
+{
+    "home": {
+        "title": "Bienvenue sur mon projet i18n",
+        "button": "Explorer"
+    },
+    "login": {
+        "title": "Connexion",
+        "email": "E-mail",
+        "password": "Mot de passe",
+        "button": "Se connecter",
+        "error": "Email ou mot de passe incorrect"
+    },
+    "register": {
+        "title": "Créer un compte",
+        "email": "E-mail",
+        "password": "Mot de passe",
+        "button": "S'inscrire"
+    },
+    "layout": {
+        "title": "Projet I18n",
+        "footer": "Pied de page du projet",
+        "nav": {
+            "home": "Accueil",
+            "login": "Connexion",
+            "register": "S'inscrire",
+            "logout": "Déconnexion"
+        }
+    }
+}
